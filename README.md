@@ -1,0 +1,2 @@
+# ALIC---Absolute-Logical-Invalidation-Concept
+THIS NEX CONCEPT IS A ONTOLOGICAL LOGICAL REVOLUTION
