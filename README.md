@@ -17,3 +17,4 @@ ________
 
 
 [ATTENTION, RESTEZ SIMPLE! plus l'IA est intelligente plus elle triche avec la logique pour fuir A.L.I]
+
